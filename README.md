@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/Gruver87">
+    <img src="https://raw.githubusercontent.com/Gruver87/Gruver87/main/assets/card-absolute-trading-bot-final.png" alt="absolute-trading-bot-final — Protocol Freeze Measurement Archive" width="880" />
+  </a>
+</p>
+
 # Спот-бот KuCoin
 
 [![ci](https://github.com/Gruver87/absolute-trading-bot-final/actions/workflows/ci.yml/badge.svg)](https://github.com/Gruver87/absolute-trading-bot-final/actions/workflows/ci.yml)
